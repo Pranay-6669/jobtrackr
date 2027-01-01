@@ -57,9 +57,26 @@ Run `npm test` inside `server`. There are 9 API and error-handling tests, all pa
 
 ## 📸 Screenshots
 
-![Home](screenshots/home.png)
+### Dashboard with status counts
+![Dashboard](screenshots/home.png)
+
+### Application cards
+![Cards](screenshots/cards.png)
+
+### Edit an application
 ![Edit](screenshots/edit.png)
-![Tests passing](screenshots/tests.png)
+
+### Filter by status
+![Filter](screenshots/filter.png)
+
+### Tests passing
+![Tests](screenshots/tests.png)
+
+### Code0: suggested fixes
+![Code0 fixes](screenshots/code0-fix.png)
+
+### Code0: suggested tests
+![Code0 tests](screenshots/code0-tests.png)
 
 ## 🤖 AI development experience
 
